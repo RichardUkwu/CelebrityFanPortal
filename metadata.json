@@ -1,0 +1,6 @@
+{
+  "name": "Pedro Pascal Fan Portal",
+  "description": "An elegant fan portal featuring an interactive media gallery, latest news feed, unreleased voice logs, and secure subscription circles dedicated to Pedro Pascal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
